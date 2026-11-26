@@ -1,0 +1,21 @@
+Herói	Universo	XP	Nível
+Homem de Ferro	Marvel	850	Ferro
+Capitão América	Marvel	1.500	Bronze
+Homem-Aranha	Marvel	3.200	Prata
+Thor	Marvel	5.800	Ouro
+Hulk	Marvel	7.500	Platina
+Doutor Estranho	Marvel	8.500	Ascendente
+Thanos	Marvel	9.500	Imortal
+Jean Grey (Fênix)	Marvel	12.000	Radiante
+Batman	DC	1.800	Bronze
+Flash	DC	2.800	Prata
+Mulher-Maravilha	DC	6.000	Ouro
+Aquaman	DC	7.800	Platina
+Superman	DC	8.800	Ascendente
+Darkseid	DC	9.800	Imortal
+Espectro	DC	15.000	Radiante
+Goku	Dragon Ball	10.500	Radiante
+Naruto	Naruto	4.500	Prata
+Luffy	One Piece	3.800	Prata
+Saitama	One Punch Man	11.000	Radiante
+Geralt de Rívia	The Witcher	1.200	Bronze
