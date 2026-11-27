@@ -3,8 +3,7 @@
 # 🦸 Classificador de Heróis
 
 Desafio proposto na **Formação Lógica de Programação** da DIO.
-Consiste em um projeto javaScript que consulta heróis pelo nome ou descobre o nível a partir de um valor de XP.  
-A interação acontece no **console**. 
+Consiste em um projeto javaScript que consulta heróis pelo nome ou descobre o nível a partir de um valor de XP. A interação do usuário acontece no **console**. 
 
 <br>
 
