@@ -2,13 +2,16 @@
 
 # 🦸 Classificador de Heróis
 
+**Desafio 1** da Formação **Lógica de Programação** na plataforma **DIO**
+
 Consulta heróis pelo nome ou descobre o nível a partir de um valor de XP.  
 A interação acontece no **console**, com um menu simples.
 
 <br>
 
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/JavaScript-Node.js-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Desafio-01-E50914?style=for-the-badge" alt="Desafio 1" />
+<img src="https://img.shields.io/badge/DIO-L%C3%B3gica%20de%20Programa%C3%A7%C3%A3o-6C63FF?style=for-the-badge" alt="DIO" />
 <img src="https://img.shields.io/badge/Console-111111?style=for-the-badge&logo=windowsterminal&logoColor=white" alt="Console" />
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
@@ -139,5 +142,7 @@ Heróis neste nível (4):
 <div align="center">
 
 🛡️ Marvel · 🦇 DC · 🐉 Dragon Ball · 🍥 Naruto · 🏴‍☠️ One Piece · 👊 One Punch Man · 🐺 The Witcher
+
+<sub>Projeto de estudo referente ao Desafio 1 da Formação Lógica de Programação da DIO.</sub>
 
 </div>
