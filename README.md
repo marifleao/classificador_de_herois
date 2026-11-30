@@ -2,9 +2,9 @@
 
 # 🦸 Classificador de Heróis
 
-**Desafio 1** da Formação **Lógica de Programação** na plataforma **DIO**
+**Desafio 1** da Formação **Lógica de Programação** na plataforma **DIO**.
 
-Consulta heróis pelo nome ou descobre o nível a partir de um valor de XP.  
+Projeto em JavaScript que consulta heróis pelo nome ou descobre o nível a partir de um valor de XP.  
 A interação acontece no **console**, com um menu simples.
 
 <br>
