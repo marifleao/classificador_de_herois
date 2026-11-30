@@ -5,7 +5,7 @@
 **Desafio 1** da Formação **Lógica de Programação** na plataforma **DIO**.
 
 Projeto em JavaScript que consulta heróis pelo nome ou descobre o nível a partir de um valor de XP.  
-A interação acontece no **console**, com um menu simples.
+A interação acontece no **console**.
 
 <br>
 
